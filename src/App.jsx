@@ -1,4 +1,4 @@
-import Portfo from "./Portofolioooo/Portfo"
+import Portfo from "./Portofolioooo/Portfo.jsx"
 
 function App() {
 
